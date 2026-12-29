@@ -1,0 +1,7 @@
+# Art direction and originality
+
+Chroma Relay is a fictional design practice that treats color layers like graphic signals. The identity combines a condensed black typographic voice, chalk paper, electric cobalt, acidic citron and red interruption. High-energy poster artwork is paired with quieter information about models. The site uses neither borrowed brand photography nor decorative stock assets.
+
+The official [Framer marketplace Adda listing](https://www.framer.com/marketplace/templates/adda/) supplied only a broad idea of colorful editorial typography and a portfolio index leading to case studies. No source, layout, images, text, fonts, assets, Framer project or license was acquired or copied. The original six SVG files use independently drawn paths, circles, bars, waves and annotation; they are not output screenshots or reproductions. Signal Crush has concentric blue paths and red field; Citron Orbit uses a yellow disc and oblique cobalt passes; Paper Pulse uses curving teal and red angular overlaps; Carbon Veil uses white nested forms and a dark circular interruption. Poster fills are artistic, not meant as precise numerical readouts.
+
+The workbench is a separate native implementation. SVG fill attributes are actual computed output. Readouts repeat hex and RGB, so perceived color alone is not required. The project has no stock font dependency, client testimonials, contact form, prices or service claim. Mobile layout uses wrapping navigation and explicit minmax grids, not hidden overflow. Reduced motion removes smooth scroll.
