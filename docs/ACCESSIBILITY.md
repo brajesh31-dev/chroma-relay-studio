@@ -1,0 +1,5 @@
+# Interaction accessibility
+
+Native labeled select elements and range inputs support keyboard focus, arrow keys, Home and End. The order reversal is a normal button changing only the draft; Apply, Undo, Reset are native buttons. The status region announces draft and applied transitions, and disabled Undo accurately reflects empty applied history. A keyboard-visible focus outline is maintained. All swatch colors have corresponding uppercase hex receipts and combined RGB numbers, and the source and backdrop values are printed independently.
+
+Art includes descriptive alternative text. The workbench SVG is labelled with the method and swatch sequence. The three fixed positions have corresponding adjacent text labels; no comparison depends solely on hue. Primary navigation wraps below the brand at small screen sizes. CSS reduced motion disables smooth scrolling and animation. No audio, flashing animation or pointer-only gesture is necessary. This is design intent plus targeted hosted browser verification, not a WCAG audit or certification; the chosen color combinations are not a recommended accessibility palette.
